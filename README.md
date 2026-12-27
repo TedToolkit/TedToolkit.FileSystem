@@ -1,6 +1,6 @@
 # TedToolkit.FileSystem
 
-[![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](COPYING.LESSER)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 `TedToolkit.FileSystem` is a .NET repository for a small file system library built around strongly typed path values and direct forwarding to the .NET Base Class Library.
 
@@ -117,4 +117,4 @@ Before publishing a package update, verify:
 
 ## License
 
-Licensed under [LGPL-3.0](COPYING.LESSER). See [COPYING](COPYING) and [COPYING.LESSER](COPYING.LESSER) for the full license text.
+Licensed under [MIT](LICENSE). See [LICENSE](LICENSE) for details.

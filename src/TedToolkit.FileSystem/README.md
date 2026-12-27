@@ -178,7 +178,7 @@ Console.WriteLine(file.ToFileInfo().Length);
 
 ## License
 
-Licensed under LGPL-3.0.
+Licensed under MIT.
 
 
 ## Explicit precondition checks
