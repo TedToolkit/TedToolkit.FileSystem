@@ -9,7 +9,7 @@
 
   <PropertyGroup>
     <Title>TedToolkit.FileSystem</Title>
-    <Description>Strongly typed, normalized file system path value objects (FilePath, DirectoryPath, FileName) with direct BCL I/O forwarding and bundled Roslyn analyzers.</Description>
+    <Description>Strongly typed, normalized file system path value objects (FilePath, DirectoryPath, FileName) with direct BCL I/O forwarding and a bundled Roslyn analyzer.</Description>
     <PackageTags>filesystem;path;io;value-object;roslyn;dotnet</PackageTags>
     <NoWarn>$(NoWarn);CA1724;RCS1231;CA2225</NoWarn>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
