@@ -1,12 +1,16 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <Import Project="..\..\externals\TedToolkit\props\CodeAnalysis.props" />
-  <Import Project="..\..\externals\TedToolkit\props\NugetPackage.props" />
-  <Import Project="..\..\externals\TedToolkit\props\AlmostAllFrameworks.props" />
+  <Import Project="CodeAnalysis.props" Sdk="TedToolkit.Build.Sdk" />
+  <Import Project="NugetPackage.props" Sdk="TedToolkit.Build.Sdk" />
+  <Import Project="AlmostAllFrameworks.props" Sdk="TedToolkit.Build.Sdk" />
+  <PropertyGroup>
+    <TargetFrameworks>$(TargetFrameworks);net11.0</TargetFrameworks>
+  </PropertyGroup>
 
   <PropertyGroup>
     <Title>TedToolkit.FileSystem</Title>
-    <Description>A small .NET library for normalized file system path value objects.</Description>
+    <Description>Strongly typed, normalized file system path value objects (FilePath, DirectoryPath, FileName) with direct BCL I/O forwarding and a bundled Roslyn analyzer.</Description>
+    <PackageTags>filesystem;path;io;value-object;roslyn;dotnet</PackageTags>
     <NoWarn>$(NoWarn);CA1724;RCS1231;CA2225</NoWarn>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>

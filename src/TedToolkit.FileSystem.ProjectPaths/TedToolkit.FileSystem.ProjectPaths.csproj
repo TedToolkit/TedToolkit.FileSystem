@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <Import Project="..\..\externals\TedToolkit\props\NugetPackage.props" />
+  <Import Project="NugetPackage.props" Sdk="TedToolkit.Build.Sdk" />
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
@@ -9,7 +9,8 @@
     <NoPackageAnalysis>true</NoPackageAnalysis>
     <RunAnalyzersDuringBuild>false</RunAnalyzersDuringBuild>
     <Title>TedToolkit.FileSystem.ProjectPaths</Title>
-    <Description>Generates strongly typed file system paths for a Git work tree.</Description>
+    <Description>Roslyn source generator that emits strongly typed TedToolkit.FileSystem paths for files and directories in a Git work tree.</Description>
+    <PackageTags>filesystem;path;git;source-generator;roslyn;tedtoolkit</PackageTags>
     <NoWarn>$(NoWarn);RS1035</NoWarn>
   </PropertyGroup>
 

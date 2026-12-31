@@ -170,6 +170,7 @@ Console.WriteLine(file.ToFileInfo().Length);
 - `net8.0`
 - `net9.0`
 - `net10.0`
+- `net11.0`
 - `net472`
 - `net48`
 - `netstandard2.0`
@@ -177,7 +178,7 @@ Console.WriteLine(file.ToFileInfo().Length);
 
 ## License
 
-Licensed under LGPL-3.0.
+Licensed under MIT.
 
 
 ## Explicit precondition checks
